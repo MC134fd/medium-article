@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #333;
+  background-color: #fff;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.banner {
+  position: relative;
+  min-height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+
+  background-image: url("images/slava-auchynnikau-f2oUwZnsv8k-unsplash.jpg");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+
+  isolation: isolate;
+}
+.banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(156, 34, 34, 0.45);
+  z-index: 0;
+}
+
+.banner .container {
+  position: relative;
+  z-index: 1;
+}
+
+.banner h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 20px;
+  font-style: italic;
+  color: #f0f0f0;
+}
+
+h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  color: #222;
+  margin-top: 40px;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+.link-medium {
+  display: inline-block;
+  color: #02b875;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.link-medium:hover {
+  color: #029160;
+  border-color: #029160;
+}
+
+@media (max-width: 720px) {
+  .banner h1 { font-size: 28px; }
+  .banner p { font-size: 16px; }
+  .container { padding: 0 15px; }
+}
